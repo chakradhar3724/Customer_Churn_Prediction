@@ -164,7 +164,8 @@ A horizontal bar chart visualizes the **Top 10 most important features** influen
 1. Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/chakradhar3724/Customer_Churn_Prediction.git
+cd Customer_Churn_Prediction
 ```
 
 2. Install dependencies
@@ -173,10 +174,10 @@ git clone <repository-url>
 pip install pandas numpy matplotlib scikit-learn lightgbm
 ```
 
-3. Run the Python script
+3. Open the notebook and run all cells
 
 ```bash
-python churn_prediction.py
+jupyter notebook Customer_Churn_Prediction.ipynb
 ```
 
 ---
